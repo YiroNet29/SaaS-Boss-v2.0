@@ -5,10 +5,10 @@ site runs). Commit ids are on branch `local-qa-fixes` until it's merged.
 
 ---
 
-## Not merged yet (branch `local-qa-fixes`, 28 Nov 2026)
+## Live since 9 Dec 2026: merge `0446676` (branch `local-qa-fixes`, 28 Nov 2026)
 
-On the branch only; the live site doesn't have these until the owner OKs a merge into `main`. No database
-changes. Found by importing the owner's own 28-app file into a test workspace.
+Merged into `main` on 9 Dec with the owner's OK (commits `9f10272`, `1b6bcc3`). No database changes.
+Found by importing the owner's own 28-app file into a test workspace.
 
 ### New
 - **Filter apps by tag.** The Apps page (every layout) has a tag menu next to the status buttons: all apps,

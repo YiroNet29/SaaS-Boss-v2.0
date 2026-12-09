@@ -1317,9 +1317,9 @@
       "who": "claude",
       "title": "Filter apps by tag",
       "detail": "Found by importing the owner's 28 apps (28 Nov): 25 are YG sites. A tag menu on the Apps page in every layout, so a group like #YG can be shown on its own.",
-      "done": false,
-      "doneAt": "",
-      "note": "On branch local-qa-fixes (commit 9f10272), not live: waits for the owner's OK to merge into main. Apps page in Classic, Timeline and Portfolio: All tags / each tag with its count / No tag; the status buttons count within the chosen tag. Tried with the owner's 28-app file in a local test workspace; unit tests plus a browser test in all three layouts."
+      "done": true,
+      "doneAt": "2026-12-09",
+      "note": "Live since merge 0446676 into main (9 Dec), commits 9f10272 and 1b6bcc3. GitHub checks green (68 browser tests); live site check after the merge: no problems. Apps page in Classic, Timeline and Portfolio: All tags / each tag with its count / No tag; the status buttons count within the chosen tag. Tried with the owner's 28-app file in a local test workspace; unit tests plus a browser test in all three layouts."
     },
     {
       "id": "I21",
@@ -1328,9 +1328,9 @@
       "who": "claude",
       "title": "Layout choice in the theme menu",
       "detail": "The owner looked for the layouts in the theme menu (25 Nov) and found only colours. The menu now has Layout above Theme.",
-      "done": false,
-      "doneAt": "",
-      "note": "On branch local-qa-fixes (commit 9f10272), not live: waits for the owner's OK to merge into main. The theme button opens one menu: Layout (Classic, Timeline, Portfolio) then Theme; Escape closes it. Browser test switches all three layouts from it."
+      "done": true,
+      "doneAt": "2026-12-09",
+      "note": "Live since merge 0446676 into main (9 Dec), commits 9f10272 and 1b6bcc3. GitHub checks green (68 browser tests); live site check after the merge: no problems. The theme button opens one menu: Layout (Classic, Timeline, Portfolio) then Theme; Escape closes it. Browser test switches all three layouts from it."
     },
     {
       "id": "I22",
@@ -1339,9 +1339,9 @@
       "who": "claude",
       "title": "Import files saved from Excel",
       "detail": "Before the owner fills in prices in Excel: Excel rewrites dates (12/15/2026) and prices ($20.00) in ways the importer read wrong.",
-      "done": false,
-      "doneAt": "",
-      "note": "On branch local-qa-fixes (commit 9f10272), not live: waits for the owner's OK to merge into main. Dates and prices as Excel writes them, semicolon/tab files, line breaks in cells; the preview lists left-out rows and guesses with Excel's row numbers and shows each renewal date; drop works. 16 new unit tests; the owner's file still reads 61 rows, 0 errors. A bug review (8 angles) found 10 points: 8 fixed, 2 left on purpose."
+      "done": true,
+      "doneAt": "2026-12-09",
+      "note": "Live since merge 0446676 into main (9 Dec), commits 9f10272 and 1b6bcc3. GitHub checks green (68 browser tests); live site check after the merge: no problems. Dates and prices as Excel writes them, semicolon/tab files, line breaks in cells; the preview lists left-out rows and guesses with Excel's row numbers and shows each renewal date; drop works. 16 new unit tests; the owner's file still reads 61 rows, 0 errors. A bug review (8 angles) found 10 points: 8 fixed, 2 left on purpose."
     }
   ]
 }
