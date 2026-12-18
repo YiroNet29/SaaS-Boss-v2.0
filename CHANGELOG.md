@@ -5,6 +5,23 @@ site runs). Commit ids are on branch `local-qa-fixes` until it's merged.
 
 ---
 
+## Not merged yet (branch `local-qa-fixes`, 18 Dec 2026)
+
+On the branch only; the live site doesn't have these until the owner OKs a merge into `main`. No database
+changes.
+
+### New
+- **Tibeb theme** (design D on the looks canvas, chosen 18 Dec): cream pages and white panels with the
+  indigo, gold, red and green of Ethiopian woven borders. The menu is cream with the open page as an indigo
+  pill, headings are in Outfit over Inter, and a thin woven stripe runs along the top. It's the seventh theme
+  in the theme menu, Settings, the command palette and the sidebar's theme button. Its fonts only download
+  when it's chosen.
+
+### Behind the scenes
+- The readability test now checks every page, dialog and the phone layout in Tibeb too.
+- A unit test of the stack health score used fixed Nov–Dec 2026 dates that are now in the past, so its
+  "clean" example had become overdue; its dates now count from today.
+
 ## Live since 9 Dec 2026: merge `0446676` (branch `local-qa-fixes`, 28 Nov 2026)
 
 Merged into `main` on 9 Dec with the owner's OK (commits `9f10272`, `1b6bcc3`). No database changes.

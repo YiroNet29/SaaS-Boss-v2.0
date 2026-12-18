@@ -138,8 +138,9 @@ test('/add: a service sent from Telegram goes into the app picked, and shows up 
   await page.reload(); // pick up the new app
   await nav(page, SERVICES);
 
-  // Named app: added straight away.
-  await tg.say('/add Supabase Pro 25 USD monthly 2026-12-15 for hotel');
+  // Named app: added straight away. (A renewal date ahead of today: a past one moves on a month.)
+  const renews = isoDay(40);
+  await tg.say(`/add Supabase Pro 25 USD monthly ${renews} for hotel`);
   await tg.waitForMessage((m) => /Added <b>Supabase \(Pro\)/.test(m.text), '"Added Supabase"');
   await expect(page.getByText('Supabase', { exact: true }).filter({ visible: true }).first()).toBeVisible();
 
@@ -158,7 +159,7 @@ test('/add: a service sent from Telegram goes into the app picked, and shows up 
     .like('id', 'svc-tg-%')
     .order('provider_name');
   expect(data).toEqual([
-    { provider_name: 'Supabase', plan: 'Pro', cost: 25, currency: 'USD', billing_cycle: 'monthly', renewal_date: '2026-12-15', product_id: `prod2-${a.ws}`, category: 'database' },
+    { provider_name: 'Supabase', plan: 'Pro', cost: 25, currency: 'USD', billing_cycle: 'monthly', renewal_date: renews, product_id: `prod2-${a.ws}`, category: 'database' },
     { provider_name: 'Vercel', plan: 'Pro', cost: 20, currency: 'USD', billing_cycle: 'monthly', renewal_date: null, product_id: `prod-${a.ws}`, category: 'hosting' },
   ]);
 });

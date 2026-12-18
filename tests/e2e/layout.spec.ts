@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { newSession, signUp, sql, q, nav, confirmIfAsked, admin, type Session, type Account } from './helpers';
+import { newSession, signUp, sql, q, nav, confirmIfAsked, admin, isoDay, type Session, type Account } from './helpers';
 
 // The dashboard's own buttons, the calendar file, and the phone layout in the light theme.
 test.describe.configure({ mode: 'serial' });
@@ -36,7 +36,7 @@ test('calendar file (.ics) has every open date', async () => {
   const { page } = s;
   const { error } = await admin()
     .from('important_dates')
-    .insert({ id: `ics-${Date.now()}`, workspace_id: a.ws, type: 'domain expiry', title: 'qa.io domain', due_date: '2027-01-15', recurrence: 'yearly', status: 'open', source: 'manual' });
+    .insert({ id: `ics-${Date.now()}`, workspace_id: a.ws, type: 'domain expiry', title: 'qa.io domain', due_date: isoDay(60), recurrence: 'yearly', status: 'open', source: 'manual' });
   expect(error).toBeNull();
   await expect(page.getByText('qa.io domain').first()).toBeAttached();
   const dl = page.waitForEvent('download');

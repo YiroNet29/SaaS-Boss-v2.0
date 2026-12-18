@@ -35,7 +35,7 @@
       "key": "improve",
       "title": "Make daily use easier",
       "desc": "Improvements for everyday use, best done after a few weeks with real data.",
-      "count": 22
+      "count": 24
     },
     {
       "key": "vault",
@@ -1342,6 +1342,28 @@
       "done": true,
       "doneAt": "2026-12-09",
       "note": "Live since merge 0446676 into main (9 Dec), commits 9f10272 and 1b6bcc3. GitHub checks green (68 browser tests); live site check after the merge: no problems. Dates and prices as Excel writes them, semicolon/tab files, line breaks in cells; the preview lists left-out rows and guesses with Excel's row numbers and shows each renewal date; drop works. 16 new unit tests; the owner's file still reads 61 rows, 0 errors. A bug review (8 angles) found 10 points: 8 fixed, 2 left on purpose."
+    },
+    {
+      "id": "I23",
+      "n": 84.99,
+      "phase": "improve",
+      "who": "claude",
+      "title": "Tibeb theme",
+      "detail": "Design D on the looks canvas (Themes page), picked by the owner on 18 Dec: cream and white with the colours of Ethiopian woven borders.",
+      "done": false,
+      "doneAt": "",
+      "note": "On branch local-qa-fixes (commit 317591e), not live: waits for the owner's OK to merge into main. Seventh theme: cream pages, white panels, cream menu with the open page as an indigo pill, Outfit headings over Inter, a woven stripe along the top. Checked in Classic, Timeline and Portfolio in the local app; the readability test covers it on every page."
+    },
+    {
+      "id": "I24",
+      "n": 84.995,
+      "phase": "improve",
+      "who": "both",
+      "title": "Bento layout on every page",
+      "detail": "Layout C on the looks canvas, picked by the owner on 18 Dec. Drawn first for every page, then built like Timeline and Portfolio.",
+      "done": false,
+      "doneAt": "",
+      "note": "18 Dec: every page drawn on the looks canvas, page \"Bento: every page\" (Apps, one app, Services, Dates, Cards & payments, Receipts, Settings; Ember, Noir Gold, Sage or Tibeb colours). Owner: check the drawings and say what to change; Claude builds it after your OK."
     }
   ]
 }

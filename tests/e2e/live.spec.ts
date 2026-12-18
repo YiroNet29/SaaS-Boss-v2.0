@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { newSession, signUp, sql, q, nav, admin, watchErrors, SERVICES, type Session, type Account } from './helpers';
+import { newSession, signUp, sql, q, nav, admin, watchErrors, isoDay, SERVICES, type Session, type Account } from './helpers';
 
 // Live updates (two tabs, and changes made by the bot or hourly job) and saving changes made offline.
 test.describe.configure({ mode: 'serial' });
@@ -34,7 +34,7 @@ test('two tabs: a date added in one appears in the other without reloading', asy
 test('a date added from outside (the bot or the hourly job) appears without reloading', async () => {
   const { page } = s;
   const { error } = await admin().from('important_dates').insert({
-    id: `outside-${Date.now()}`, workspace_id: a.ws, type: 'custom', title: 'Pushed from outside', due_date: '2027-02-01', recurrence: 'none', status: 'open', source: 'manual',
+    id: `outside-${Date.now()}`, workspace_id: a.ws, type: 'custom', title: 'Pushed from outside', due_date: isoDay(75), recurrence: 'none', status: 'open', source: 'manual',
   });
   expect(error).toBeNull();
   await expect(page.getByText('Pushed from outside')).toBeVisible();
