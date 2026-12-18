@@ -1,11 +1,11 @@
-export type Theme = 'vscode' | 'midnight' | 'light' | 'noir' | 'sage' | 'ember';
+export type Theme = 'vscode' | 'midnight' | 'light' | 'noir' | 'sage' | 'ember' | 'tibeb';
 
 export interface ThemeOption {
   id: Theme;
   name: string;
   shortLabel: string;
   description: string;
-  iconName: 'code' | 'moon' | 'sun' | 'gem' | 'leaf' | 'flame';
+  iconName: 'code' | 'moon' | 'sun' | 'gem' | 'leaf' | 'flame' | 'stripes';
   /** Classes put on <html>: `dark` or `light` picks the base styling, `theme-*` the palette. */
   classes: string[];
 }
@@ -59,6 +59,14 @@ export const THEME_OPTIONS: ThemeOption[] = [
     description: 'Warm charcoal and cream with ember-orange accents and soft serif headings.',
     iconName: 'flame',
     classes: ['dark', 'theme-ember'],
+  },
+  {
+    id: 'tibeb',
+    name: 'Tibeb',
+    shortLabel: 'Tibeb',
+    description: 'Cream and white with the indigo, gold, red and green of Ethiopian woven borders.',
+    iconName: 'stripes',
+    classes: ['light', 'theme-tibeb'],
   },
 ];
 

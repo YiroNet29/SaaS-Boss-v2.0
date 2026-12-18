@@ -8,7 +8,7 @@ import { findLowContrast, findUnnamed } from './contrast';
 test.describe.configure({ mode: 'serial' });
 
 // Every theme in the app's theme list (src/context/ThemeContext.tsx).
-const THEMES = ['vscode', 'midnight', 'light', 'noir', 'sage', 'ember'];
+const THEMES = ['vscode', 'midnight', 'light', 'noir', 'sage', 'ember', 'tibeb'];
 let s: Session;
 
 test.beforeAll(async ({ browser }) => {

@@ -11,6 +11,7 @@ import {
   PanelLeft,
   PanelTop,
   Columns3,
+  Rows4,
 } from 'lucide-react';
 import { useTheme, Theme, THEME_OPTIONS, themeOption, LAYOUT_OPTIONS, layoutOption, type Layout } from '../../context/ThemeContext';
 
@@ -21,6 +22,7 @@ const ICONS = {
   gem: { Icon: Gem, color: 'text-yellow-500' },
   leaf: { Icon: Leaf, color: 'text-emerald-500' },
   flame: { Icon: Flame, color: 'text-orange-500' },
+  stripes: { Icon: Rows4, color: 'text-blue-600' },
 } as const;
 
 const LAYOUT_ICONS: Record<Layout, typeof PanelLeft> = { classic: PanelLeft, timeline: PanelTop, portfolio: Columns3 };

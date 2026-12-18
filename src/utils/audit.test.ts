@@ -4,6 +4,9 @@ import { calculateStackHealth, calculateMonthlyCashflowForecast } from './audit'
 import { ServiceLink, ImportantDate, Product } from '../types';
 import { ProviderConcentrationStat } from './cost';
 
+// Dates relative to today: fixed ones fall into the past and the "clean" stack turns overdue.
+const inDays = (n: number) => new Date(Date.now() + n * 86_400_000).toISOString().slice(0, 10);
+
 describe('SaaS Stack Health & Audit Logic', () => {
   const sampleProducts: Product[] = [
     {
@@ -44,7 +47,7 @@ describe('SaaS Stack Health & Audit Logic', () => {
       cost: 15,
       currency: 'USD',
       autoRenew: true,
-      renewalDate: '2026-11-01',
+      renewalDate: inDays(20),
       status: 'active',
       vaultRefs: [
         {
@@ -71,7 +74,7 @@ describe('SaaS Stack Health & Audit Logic', () => {
       cost: 14,
       currency: 'USD',
       autoRenew: true,
-      renewalDate: '2026-12-15',
+      renewalDate: inDays(120),
       status: 'active',
       vaultRefs: [],
       notes: 'No secret inside',
@@ -84,7 +87,7 @@ describe('SaaS Stack Health & Audit Logic', () => {
       id: 'd1',
       workspaceId: 'ws1',
       title: 'SSL Certificate Renewal',
-      dueDate: '2026-11-20',
+      dueDate: inDays(60),
       type: 'SSL expiry',
       recurrence: 'yearly',
       status: 'open',

@@ -100,6 +100,19 @@ export const MonthlySpendTrendChart: React.FC<MonthlySpendTrendChartProps> = ({ 
         dotStroke: '#b9532a',
       };
     }
+    if (theme === 'tibeb') {
+      return {
+        stroke: '#2b3a9a',
+        fillStart: 'rgba(43, 58, 154, 0.2)',
+        fillEnd: 'rgba(43, 58, 154, 0.01)',
+        grid: '#e7e1d5',
+        axisText: '#5f6480',
+        tooltipBg: '#ffffff',
+        tooltipBorder: '#e7e1d5',
+        tooltipText: '#161a33',
+        dotStroke: '#2b3a9a',
+      };
+    }
     // Light
     return {
       stroke: '#4f46e5',

@@ -3,10 +3,10 @@ import assert from 'node:assert';
 import { THEME_OPTIONS, ALL_THEME_CLASSES, savedTheme, nextTheme, themeOption } from './themes';
 
 describe('themes', () => {
-  test('six themes: the original three first, then Noir Gold, Sage and Ember', () => {
+  test('seven themes: the original three first, then Noir Gold, Sage, Ember and Tibeb', () => {
     assert.deepStrictEqual(
       THEME_OPTIONS.map((o) => o.id),
-      ['vscode', 'midnight', 'light', 'noir', 'sage', 'ember']
+      ['vscode', 'midnight', 'light', 'noir', 'sage', 'ember', 'tibeb']
     );
   });
 
@@ -19,10 +19,11 @@ describe('themes', () => {
     assert.deepStrictEqual(themeOption('midnight').classes, ['dark', 'theme-midnight']);
     assert.deepStrictEqual(themeOption('light').classes, ['light']);
     assert.deepStrictEqual(themeOption('sage').classes, ['light', 'theme-sage']);
+    assert.deepStrictEqual(themeOption('tibeb').classes, ['light', 'theme-tibeb']);
   });
 
   test('switching removes every theme class, including the new ones', () => {
-    for (const c of ['dark', 'light', 'theme-vscode', 'theme-midnight', 'theme-noir', 'theme-sage', 'theme-ember']) {
+    for (const c of ['dark', 'light', 'theme-vscode', 'theme-midnight', 'theme-noir', 'theme-sage', 'theme-ember', 'theme-tibeb']) {
       assert.ok(ALL_THEME_CLASSES.includes(c), c);
     }
   });
